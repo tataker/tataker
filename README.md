@@ -37,4 +37,4 @@ Página pessoal reunindo minha apresentação, objetivos na área de tecnologia,
 
 - **Portfólio:** [tataker.github.io/meu_portifolio](https://tataker.github.io/meu_portifolio/)
 - **GitHub:** [@tataker](https://github.com/tataker)
-- **LinkedIn:** *(adicione aqui o link do LinkedIn quando tiver)*
+
